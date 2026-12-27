@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_dark">#171923</color>
+    <color name="brand_accent">#6C63FF</color>
+    <color name="screen_background">#FFFFFF</color>
+</resources>
